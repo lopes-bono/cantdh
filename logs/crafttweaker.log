@@ -1,0 +1,13 @@
+[17:56:59.112][INFO][CraftTweaker-EarlyInit]: CraftTweaker is running on a Minecraft 1.21.1 production server modded with platform Fabric
+[17:56:59.127][INFO][CraftTweaker-EarlyInit]: Successfully injected RecipeFS file system
+[17:57:09.614][INFO][CraftTweaker-Plugins]: Successfully identified and loaded plugin farmersdelight:crafttweaker_plugin
+[17:57:09.615][INFO][CraftTweaker-Plugins]: Successfully identified and loaded plugin crafttweaker:fabric
+[17:57:09.621][INFO][CraftTweaker-Plugins]: Successfully identified and loaded plugin crafttweaker:compatibility
+[17:57:09.621][INFO][CraftTweaker-Plugins]: Successfully identified and loaded plugin crafttweaker:common
+[17:57:10.235][INFO][CraftTweaker]: The following mods have explicit CraftTweaker support, provided through the CraftTweaker compatibility plugin:
+[17:57:10.236][INFO][CraftTweaker]: - 'crafttweaker' version '21.0.35'
+[17:57:10.236][INFO][CraftTweaker]: - 'farmersdelight' version '1.21.1-3.2.2+refabricated'
+[17:57:10.833][INFO][CraftTweaker-ZenCode]: Started loading scripts for loader 'initialize'
+[17:57:11.340][INFO][CraftTweaker-ZenCode]: Compiling and executing scripts
+[17:57:11.395][INFO][CraftTweaker-ZenCode]: Successfully initialized modules [crafttweaker, expansions]
+[17:57:11.545][INFO][CraftTweaker-ZenCode]: Execution for loader 'initialize' completed successfully

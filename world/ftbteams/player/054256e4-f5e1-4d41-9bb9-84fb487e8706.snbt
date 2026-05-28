@@ -1,0 +1,17 @@
+{
+	id: "054256e4-f5e1-4d41-9bb9-84fb487e8706"
+	type: "player"
+	player_name: "BonoLopes1"
+	ranks: {
+		054256e4-f5e1-4d41-9bb9-84fb487e8706: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "BonoLopes1"
+		"ftbteams:description": ""
+		"ftbteams:color": "#65FF59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
